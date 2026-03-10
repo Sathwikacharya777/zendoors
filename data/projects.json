@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "title": "Brighton Residence",
+    "category": "Residential",
+    "location": "Brighton, VIC",
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1200&auto=format&fit=crop",
+    "description": "Custom steel frame glass bifold doors and fixed windows creating a seamless indoor-outdoor transition."
+  },
+  {
+    "id": "2",
+    "title": "Templestowe Luxury Home",
+    "category": "Residential",
+    "location": "Templestowe, VIC",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1200&auto=format&fit=crop",
+    "description": "Featuring our signature Zen Batten Iron Pivot Entry Door and arched side windows."
+  },
+  {
+    "id": "3",
+    "title": "Surry Hills Cafe",
+    "category": "Commercial",
+    "location": "Surry Hills, NSW",
+    "image": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1200&auto=format&fit=crop",
+    "description": "W40 Ottostumm Hot Rolled Solid Swiss Steel arched windows used to frame the storefront."
+  }
+]

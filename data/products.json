@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "title": "Zen Batten Iron Pivot Door",
+    "slug": "zen-batten-iron-pivot-door",
+    "category": "Iron Entry Doors",
+    "image": "https://images.unsplash.com/photo-1596489392231-827fc3921822?q=80&w=1200&auto=format&fit=crop",
+    "price": "From $5,500.00",
+    "description": "Modern vertical iron batten extrusion design in a pivot operation."
+  },
+  {
+    "id": "2",
+    "title": "Wrought Iron Arch Hinge Door",
+    "slug": "wrought-iron-arch-hinge-door",
+    "category": "Iron Entry Doors",
+    "image": "https://images.unsplash.com/photo-1510629739502-86162dc4a781?q=80&w=1200&auto=format&fit=crop",
+    "price": "From $4,900.00",
+    "description": "Classic wrought iron arched single or double hinge doors."
+  },
+  {
+    "id": "3",
+    "title": "Steel Frame Glass Bifold Doors",
+    "slug": "steel-frame-glass-bifold-doors",
+    "category": "Steel Doors",
+    "image": "https://images.unsplash.com/photo-1509644851169-2acc08aa25b5?q=80&w=1200&auto=format&fit=crop",
+    "price": "From $6,200.00",
+    "description": "Galvanised W40 Profile steel frame bifold doors, compliant to AS2047."
+  },
+  {
+    "id": "4",
+    "title": "Steel Frame Fixed Windows",
+    "slug": "steel-frame-fixed-windows",
+    "category": "Steel Windows",
+    "image": "https://images.unsplash.com/photo-1600607688969-a5bfcd646154?q=80&w=1200&auto=format&fit=crop",
+    "price": "From $1,200.00",
+    "description": "Custom made steel fixed windows with W40 Swiss profile."
+  }
+]
